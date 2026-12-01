@@ -2,7 +2,7 @@
   "name": "warren",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.24.0",
   "engines": {
     "node": ">=24"
   },
@@ -23,12 +23,12 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.10.0",
-    "@better-auth/cimd": "1.7.27",
-    "@better-auth/mcp": "1.7.27",
-    "@better-auth/oauth-provider": "1.7.27",
+    "@better-auth/cimd": "1.7.28",
+    "@better-auth/mcp": "1.7.28",
+    "@better-auth/oauth-provider": "1.7.28",
     "@modelcontextprotocol/node": "2.1.2",
     "@modelcontextprotocol/server": "2.4.0",
-    "better-auth": "1.7.27",
+    "better-auth": "1.7.28",
     "kysely-postgres-js": "5.1.0",
     "postgres": "^4.1.1",
     "tsx": "^4.23.15",
@@ -37,10 +37,10 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",
-    "@electric-sql/pglite": "^0.5.16",
-    "@electric-sql/pglite-socket": "^0.2.19",
+    "@electric-sql/pglite": "^0.6.0",
+    "@electric-sql/pglite-socket": "^0.3.0",
     "@types/node": "^24.19.2",
-    "railway": "3.17.0",
+    "railway": "3.19.1",
     "typescript": "^7.0.2",
     "vitest": "^5.1.0"
   }
